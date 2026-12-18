@@ -62,4 +62,5 @@ if __name__ == "__main__":
     datos = extraer_datos()
     total = calcular_datos(datos)
     print(f"Total de ventas (con IVA): {total:,.2f} $")
+    print(f"Probado")
 
